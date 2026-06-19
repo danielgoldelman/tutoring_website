@@ -29,12 +29,6 @@ const docData = [
         viewingId: "2PACX-1vT-aEO47fc-IYw5crPc_ybK7BYPwQablSQBjv7TEDfgvllh98-acvPOz7kfJIcyFaLWWzPyNBnfrI-O", 
         docId: "13ntEI1hZLYeEsNwVaOxImABvffgEDTfSuyscrhY-oqE",
         previewUrl: ""
-    },
-    { 
-        title: "KWL", 
-        viewingId: "2PACX-1vT-aEO47fc-IYw5crPc_ybK7BYPwQablSQBjv7TEDfgvllh98-acvPOz7kfJIcyFaLWWzPyNBnfrI-O", 
-        docId: "13ntEI1hZLYeEsNwVaOxImABvffgEDTfSuyscrhY-oqE",
-        previewUrl: ""
     }
 ];
 
